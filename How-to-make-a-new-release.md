@@ -2,7 +2,7 @@
 
 ## Testing
 
-- Run any sanity tests (for 404 files, consistency checking with JSON)
+- Run any sanity tests (for 404 errors on source review files, consistency checking with JSON)
 - Make sure you have rights to upload files to RePOD to appropriate datasets
 
 ## Uploading to RePOD
