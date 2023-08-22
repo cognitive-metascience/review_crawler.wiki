@@ -2,7 +2,7 @@
 
 ## Testing
 
-- Run any sanity tests (for 404 errors on source review files, consistency checking with JSON)
+- Run any sanity tests (for 404 errors on source review files, consistency checking with JSON, consistency of the file extension with the actual file type, ie. .doc containing a .pdf file)
 - Make sure you have rights to upload files to RePOD to appropriate datasets
 
 ## Uploading to RePOD
